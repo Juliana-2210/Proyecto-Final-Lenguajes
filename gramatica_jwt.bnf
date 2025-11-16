@@ -1,0 +1,4 @@
+<JWT> ::= <HEADER> '.' <PAYLOAD> '.' <SIGNATURE>
+<HEADER> ::= base64url(JSON)
+<PAYLOAD> ::= base64url(JSON)
+<SIGNATURE> ::= base64url(binary)
